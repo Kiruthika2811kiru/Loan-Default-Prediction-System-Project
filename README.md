@@ -220,7 +220,7 @@ How to Run
 
 Clone the Repository
 
-git clone 
+git clone : https://github.com/Kiruthika2811kiru/Loan-Default-Prediction-System-Project.git
 cd loan-default-predictor
 
 Install Dependencies
